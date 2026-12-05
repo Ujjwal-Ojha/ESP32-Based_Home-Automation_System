@@ -81,5 +81,5 @@ The custom PCB schematic and layout have been developed in KiCad. Firmware devel
 
 **Ujjwal Ojha**
 
-Electronics and Communication Engineering
+Electronics Engineering
 
